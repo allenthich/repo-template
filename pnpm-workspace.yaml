@@ -1,0 +1,2 @@
+# Makes pnpm reject a Node.js version outside `engines`. pnpm 10 ignores `devEngines.runtime`.
+engineStrict: true
