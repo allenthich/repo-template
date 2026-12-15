@@ -1,0 +1,35 @@
+{
+  "name": "repo-template",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A GitHub template repository: stack-agnostic governance, a minimal TypeScript starter, and optional packs.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26 <27"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26 <27",
+      "onFail": "error"
+    }
+  },
+  "packageManager": "pnpm@10.25.0",
+  "scripts": {
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "lint": "oxlint",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "check": "pnpm run fmt:check && pnpm run lint && pnpm run typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2",
+    "yaml": "2.9.1"
+  }
+}
