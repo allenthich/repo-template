@@ -31,10 +31,8 @@ develop it.
 Read a pack only when you adopt it. Nothing in `packs/` applies to this
 repository's own code.
 
-| Pack           | Read when you adopt it                                           |
-| -------------- | ---------------------------------------------------------------- |
-| Effect v4      | [packs/effect-v4/README.md](packs/effect-v4/README.md)           |
-| Release Please | [packs/release-please/README.md](packs/release-please/README.md) |
+- [Effect v4](packs/effect-v4/README.md)
+- [Release Please](packs/release-please/README.md)
 
 ## Ways to hurt yourself
 
@@ -123,7 +121,8 @@ Most code changes need no doc update, because agents read the code.
   [Google developer documentation style guide](https://developers.google.com/style/)
   for voice, tense, person, and sentence-case headings.
 - Wrap prose at 80 characters, number lists with real numbers, and don't use
-  `[TOC]`, which GitHub shows as literal text.
+  `[TOC]`, which GitHub shows as literal text. `oxfmt` sets list spacing, so
+  ignore the docguide's four-column indent.
 
 ## Where code lives
 

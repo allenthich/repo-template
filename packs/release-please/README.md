@@ -61,9 +61,9 @@ Run these steps from the repository root, before you delete `packs/`.
    and approve pull requests**. Without it, `GITHUB_TOKEN` can't open the
    release pull request.
 
-3. If `main` has required checks, create a fine-grained personal access token for
-   this repository. Give it read and write access to contents, issues, and pull
-   requests, and save it as the `RELEASE_TOKEN` Actions secret.
+3. If `main` has required checks, create a fine-grained personal access token
+   for this repository. Give it read and write access to contents, issues, and
+   pull requests, and save it as the `RELEASE_TOKEN` Actions secret.
 
    GitHub doesn't start workflows for a pull request that `GITHUB_TOKEN` opens.
    Without `RELEASE_TOKEN`, the required checks never report. To start them by

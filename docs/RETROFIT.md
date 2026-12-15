@@ -1,4 +1,4 @@
-# Adopt the standard in an existing repository
+# Retrofit an existing repository
 
 This guide adds the template's two layers to a repository that already has code.
 It uses three pull requests, so each one stays reviewable and useful alone. If
@@ -121,3 +121,10 @@ access.
    and names the four sections.
 2. Fill in the body. The check runs again and passes.
 3. Confirm that the merge button waits for the required checks.
+
+## See also
+
+- [Architecture](ARCHITECTURE.md): the reasons behind each check.
+- [GitHub rulesets][rulesets]: every rule that you can add to a branch.
+
+[rulesets]: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets

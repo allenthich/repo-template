@@ -66,9 +66,16 @@ succeeds. You can rename, split, or add jobs without editing branch protection.
 ### Pull request policy in its own workflow
 
 `pr-policy.yml` runs on every target branch and again when someone edits the
-title or body. CI runs only for `main` and doesn't repeat for an edit. The
-policy checks the title and not each commit message, because a squash merge
-keeps only the title.
+title or body. CI runs only for `main` and doesn't repeat for an edit.
+
+`pr-policy.mts` checks that the title is a Conventional Commit and that the four
+template sections have content. A template alone doesn't hold: pull requests
+drift to their own headings. The policy doesn't read commit messages, because a
+squash merge keeps only the title.
+
+The script replaces `commitlint`, which can't check the template sections and
+needs a `package.json` and a lockfile. The rule against AI attribution stays in
+`AGENTS.md` only, because a check needs a list of tool names that goes stale.
 
 The policy runs on `pull_request`, so a pull request can change the script that
 checks it. That is acceptable: the token is read-only, and a reviewer sees the
@@ -90,3 +97,12 @@ Don't reintroduce these without a new constraint that justifies the cost:
 - **Lazy `1.` numbering and `[TOC]`.** Repeated `1.` markers are hard to follow
   in source and diffs, and GitHub shows `[TOC]` as literal text. Real numbers
   and GitHub's outline menu replace them.
+
+## See also
+
+- [Conventional Commits](https://www.conventionalcommits.org/): the title format
+  that the policy checks.
+- [Secure use of GitHub Actions][secure-use]: the reasons to pin actions and
+  limit tokens.
+
+[secure-use]: https://docs.github.com/en/actions/reference/security/secure-use
